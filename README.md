@@ -146,6 +146,21 @@ python run_pipeline.py --mode full --normal-list normal_images.txt
 ========================================
 ```
 
+## 效果展示
+**当轨枕和扣件存在缺陷或者异物时检测框标红,正常标绿，边缘截断标蓝**
+![检测结果1](assets/00014_37.02506_10-57-13-775_3D2_0_result.jpg)
+![检测结果2](assets/00392_37.66747_11-05-19-681_3D0_0_result.jpg)
+![检测结果3](assets/00532_37.90560_11-07-15-056_3D2_0_result.jpg)
+![检测结果4](assets/00690_38.17301_11-09-15-447_3D2_0_result.jpg)
+![检测结果4](assets/01656_39.81566_11-21-01-482_3D0_0_result.jpg)
+
+**部分Patchcore热力图展示**
+![图1](assets/8634888a-bfdd-4d65-853e-722d64fd9d83.png)
+![图2](assets/c85286ee-de97-4abd-b01e-c8ea80e226b7.png)
+![图3](assets/cd9e0e95-3cbc-413b-899e-291dd213973c.png)
+![图4](assets/d187a138-e180-46fe-9270-29cb7e44c8a3.png)
+![图4](assets/da47c797-6e0a-43f0-a57d-f66d34d4e8c7.png)
+
 ## 环境变量参考
 
 | 变量 | 默认值 | 说明 |
@@ -159,15 +174,6 @@ python run_pipeline.py --mode full --normal-list normal_images.txt
 | `SFA_ANOMALY_THRESH_SLEEPER` | `0.5` | 轨枕异常阈值 |
 | `SFA_MAX_TRAIN_SAMPLES` | `5000` | 每类最大训练样本数 |
 
-## 与旧版（手写 PatchCore）比较
-
-| | 旧版 (patchcore_core.py) | 新版 (anomalib_core.py) |
-|---|---|---|
-| 代码行数 | ~565 行 | ~230 行 |
-| PatchCore 实现 | 手写 | Intel Anomalib 官方 |
-| 测试覆盖 | 无 | Anomalib 自带 |
-| 特征提取 | 手动 hook | 自动化 |
-| 模型导出 | 自定义格式 | .pt / ONNX / OpenVINO |
 
 ## 注意事项
 
