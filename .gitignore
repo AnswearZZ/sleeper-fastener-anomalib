@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights (too large for GitHub)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.openvino
+
+# Output directories
+output/
+models/
+runs/
+
+# Local config (contains user-specific paths)
+patchcore_yolo.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

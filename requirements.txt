@@ -1,0 +1,17 @@
+torch>=2.0
+torchvision>=0.15
+anomalib<2
+pytorch-lightning
+ultralytics
+opencv-python
+numpy
+pandas
+matplotlib
+tqdm
+omegaconf
+rich
+rich-argparse
+einops
+timm
+kornia
+scikit-learn

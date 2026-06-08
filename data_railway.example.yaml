@@ -1,0 +1,13 @@
+# YOLO 数据集配置文件（示例）
+# 使用方法：复制为 data_railway.yaml 并修改为你的实际路径
+#
+# 格式参考: https://docs.ultralytics.com/datasets/detect/
+
+# 训练/验证图像列表文件（每行一个图像路径）
+train: "/path/to/your/dataset/train.txt"
+val: "/path/to/your/dataset/val.txt"
+
+# 类别定义
+names:
+  0: fastener   # 扣件
+  1: sleeper    # 轨枕

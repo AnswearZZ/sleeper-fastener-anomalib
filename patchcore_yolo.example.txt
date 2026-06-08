@@ -1,0 +1,6 @@
+# PatchCore 训练图像列表路径
+# 使用方法：复制为 patchcore_yolo.txt，写入你的实际路径
+# 此文件会被 run_pipeline.py 的交互菜单自动读取
+#
+# 示例（取消注释并修改为你的路径）:
+# /path/to/your/normal_images.txt
